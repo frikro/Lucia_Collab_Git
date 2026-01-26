@@ -110,6 +110,7 @@ def preprocess_masks(files,marker,structural_img_folder,orig_ending,output_folde
 
 
 def preprocess_wrapper():
+    #here we run all functions and provide the necessary information
     #create_symbolic_links()
     #import_csv_files(data_path)
     preprocess_masks(files='/DataTempVolatile/Friedrich/final/raw/Max_Masks/segmenter_output_orig_space_delcode_longitudinal',
